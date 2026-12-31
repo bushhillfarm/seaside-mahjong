@@ -207,7 +207,7 @@
     let n = 0; const landed = [];
     count(); sel = -1; hint = null;
     while (game.undo.length && Array.isArray(game.undo[game.undo.length - 1])) {
-      if (M.solve(game.s, game.on, game.v, 250).moves) break;
+      if (M.solve(game.s, game.on, game.v, 800).moves) break;
       landed.push(...unwind()); n++;
     }
     Sound.play('back'); draw(); land(landed); save();
